@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent
+        {
+            background-color: thistle;
+            width: 100;
+            height:700px;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .child{
+            background-color: tomato;
+            width: 150px;
+            height: 200px;
+            margin: 10px;
+        }
+        button{
+            background-color: blueviolet;
+            color: yellow;
+            width: 100px;
+            height: 200;
+            border-radius: 1px;
+            border: 10px;
+            justify-content: center;
+        }
+        button:hover
+        {
+            background-color: cadetblue;
+            font-size: medium;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+      <div class="child">
+        <button>submit</button>
+      </div>
+      <div class="child">
+      </div>
+      <div class="child">
+      </div>
+    </div>
+</body>
+</html>

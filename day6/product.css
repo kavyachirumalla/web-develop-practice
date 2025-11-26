@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.box1{
+    background-color: white;
+    border-radius: 1px;
+    margin-bottom: 0;
+    
+}
+.box2{ 
+    margin-top: 0;
+    padding: 10px;
+    width: 400px;
+}
+.img{
+    padding-left: 150px;
+}
+.content1,
+.content2,
+.content3
+{
+    background-color:yellow;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    padding-left: 159px;
+    height: 20px;
+}
+.content1 h4,
+.content2 h4,
+.content3 h4 {
+    margin: 0;
+}
+.content1 h4{
+    font-family: 'Times New Roman', Times, serif;
+}
+.content2 h4{
+    padding-left: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.content3 h4{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 30px;
+}

@@ -1,0 +1,14 @@
+body{
+    background-color: cornsilk;
+}
+.title{
+    text-align: center;
+    color: black;
+    background-color: yellow;
+}
+h2{
+    background-color: yellow;
+}
+p{
+    font-size: medium;
+}

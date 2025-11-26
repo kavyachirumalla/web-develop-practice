@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buttons</title>
+    <style>
+        button{
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            height: 50px;
+        }
+        #redBtn:hover{background-color: red;color: white;}
+        #greenBtn:hover{background-color:green;color: white;}
+        #blueBtn:hover{background-color: blue;color: white;}
+        #yellowBtn:hover{background-color: yellow;color: white;}
+    </style>
+</head>
+<body>
+    <button id="redBtn">Red</button>
+    <button id="greenBtn">green</button>
+    <button id="blueBtn">blue</button>
+    <button id="yellowBtn">yellow</button>
+    <script>
+        document.getElementById("redBtn").onclick=function(){
+            document.body.style.background="red";
+        };
+        document.getElementById("greenBtn").onclick=function(){
+            document.body.style.background="green";
+        };
+        document.getElementById("blueBtn").onclick=function(){
+            document.body.style.background="blue";
+        };
+        document.getElementById("yellowBtn").onclick=function(){
+            document.body.style.background="yellow";
+        };
+    </script> 
+</body>
+</html>
